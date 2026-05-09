@@ -1,5 +1,18 @@
 # better-auth
 
+## 1.6.11
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @better-auth/core@1.6.11
+  - @better-auth/drizzle-adapter@1.6.11
+  - @better-auth/kysely-adapter@1.6.11
+  - @better-auth/memory-adapter@1.6.11
+  - @better-auth/mongo-adapter@1.6.11
+  - @better-auth/prisma-adapter@1.6.11
+  - @better-auth/telemetry@1.6.11
+
 ## 1.6.10
 
 ### Patch Changes

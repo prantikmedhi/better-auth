@@ -1,5 +1,14 @@
 # auth
 
+## 1.6.11
+
+### Patch Changes
+
+- Updated dependencies []:
+  - better-auth@1.6.11
+  - @better-auth/core@1.6.11
+  - @better-auth/telemetry@1.6.11
+
 ## 1.6.10
 
 ### Patch Changes

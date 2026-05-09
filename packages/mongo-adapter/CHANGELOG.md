@@ -1,5 +1,12 @@
 # @better-auth/mongo-adapter
 
+## 1.6.11
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @better-auth/core@1.6.11
+
 ## 1.6.10
 
 ### Patch Changes
